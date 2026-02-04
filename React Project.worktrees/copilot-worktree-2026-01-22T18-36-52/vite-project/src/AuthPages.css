@@ -1,0 +1,113 @@
+.auth-page {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f2f2f2;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.auth-card {
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 500px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.auth-logo {
+    width: 60px;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+.auth-card h1 {
+    font-size: 1.8rem;
+    color: #003311;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    font-size: 0.9rem;
+    color: #555;
+    margin-bottom: 25px;
+}
+
+.auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    text-align: left;
+}
+
+.input-field label {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.input-field {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.input-field input {
+    width: 100%;
+    padding: 12px 16px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    transition: border 0.3s, box-shadow 0.3s;
+    font-size: 0.95rem;
+    box-sizing: border-box;
+}
+
+.input-field input:focus {
+    border-color: #003311;
+    box-shadow: 0 0 0 3px rgba(0, 51, 17, 0.1);
+}
+
+.name-group {
+    display: flex;
+    gap: 12px;
+    width: 100%;
+}
+
+.name-group .input-field {
+    flex: 1;
+    min-width: 0;
+}
+
+.auth-main-btn {
+    background-color: #003311;
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.auth-main-btn:hover {
+    background-color: #004d1a;
+}
+
+.auth-switch {
+    margin-top: 25px;
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.auth-switch span {
+    color: #003311;
+    font-weight: 700;
+    cursor: pointer;
+    text-decoration: underline;
+}

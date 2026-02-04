@@ -1,0 +1,12 @@
+
+
+Serveri run olunmasi ucun:
+cd Serverr/server
+node index.js
+
+
+
+Clientin run olunmasi ucun:
+cd "React Project/vite-project"
+npm install
+npm run dev
